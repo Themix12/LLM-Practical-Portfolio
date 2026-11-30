@@ -24,9 +24,37 @@ I completed this practical using Python in Google Colab.
 
 ## Results and Evidence
 
-The model was trained to classify reviews as positive or negative. I also generated word frequency charts and a classification report to evaluate the model.
+The dataset contained 2,748 reviews. I used 2,198 samples for training and 550 samples for testing.
 
-The source code and screenshots are included in this lab folder.
+The Bag of Words representation produced 4,487 features.
+
+### Model Performance
+
+| Metric | Result |
+| --- | --- |
+| Accuracy | 80.73% |
+| Precision | 80.48% |
+| Recall | 77.99% |
+| F1-score | 79.22% |
+
+### Testing with New Sentences
+
+| Sentence | Prediction |
+| --- | --- |
+| This product is amazing and works really fast! | Positive |
+| Worst service ever, completely wasted my money. | Negative |
+| The movie was okay, nothing special. | Positive |
+
+The model performed well on clear positive and negative sentences. However, the third sentence showed that mixed opinions can be difficult to classify.
+
+### Supporting Evidence
+
+- [Python Source Code](notebook/pusl3205_lab1.py)
+- [Practical Screenshots](screenshots/)
+
+The screenshots show the implementation and results of all eight tasks.
+
+
 
 ## Observations
 
