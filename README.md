@@ -32,6 +32,15 @@ It includes practical implementations, source code, notebooks, screenshots, resu
 - Integrate external APIs and automate workflows.
 - Evaluate practical results and document learning outcomes.
 
+## Laboratory Sessions
+
+- [Lab 01 - Machine Learning](Lab-01-Machine-Learning/)
+- [Lab 02 - LLMs in Everyday Life](Lab-02-LLM-Everyday-Life/)
+- [Lab 03 - Tiny Transformer](Lab-03-Tiny-Transformer/)
+- [Lab 04 - Fine-Tuning](Lab-04-Fine-Tune/)
+- [Lab 05 - RAG Pipeline](Lab-05-RAG/)
+- [Lab 06 - AI Agents](Lab-06-AI-Agents/)
+
 ## Final Reflection
 
-The final reflection summarizes the knowledge, practical skills, challenges, and experience gained throughout the module.
+- [View Final Reflection](Final-Reflection.md)
